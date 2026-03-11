@@ -6,7 +6,7 @@ const Footer = () => {
         <div className="mt-4 flex justify-center space-x-4">
           <a href="https://github.com" className="hover:text-accent transition-colors">GitHub</a>
           <a href="https://linkedin.com" className="hover:text-accent transition-colors">LinkedIn</a>
-          <a href="mailto:email@example.com" className="hover:text-accent transition-colors">Email</a>
+          <a href="mailto:Diopiiii01@gmail.com" className="hover:text-accent transition-colors">Email</a>
         </div>
       </div>
     </footer>

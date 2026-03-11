@@ -9,7 +9,7 @@ const Navbar = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-16">
           <div className="flex items-center">
-            <Link to="/" className="text-xl font-bold">Mon Portfolio</Link>
+            <Link to="/" className="text-xl font-bold">Diopiiii01</Link>
           </div>
           <div className="hidden md:flex items-center space-x-4">
             <Link to="/" className="hover:text-accent transition-colors">Accueil</Link>

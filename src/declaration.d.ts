@@ -1,0 +1,9 @@
+declare module "*.jpg";
+declare module "*.png";
+declare module "*.jpeg";
+declare module "*.gif";
+declare module "*.svg" {
+  import React from "react";
+  const content: React.FC<React.SVGProps<SVGSVGElement>>;
+  export default content;
+}
